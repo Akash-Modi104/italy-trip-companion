@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101a27">
+  <title>Italy · Trip Companion</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar"><div class="brand"><span class="brandmark">✳</span><span>via<span class="brand-light">italia</span></span></div><span class="trip-tag" id="italyClock">ITALY · 20–24 JAN 2027</span></header>
+    <main>
+      <section class="intro"><p class="eyebrow">YOUR ITALY JOURNEY</p><h1>Every stop.<br><em>One place.</em></h1><p class="intro-copy">Rome, Florence, Pisa and Milan, with your routes and travel documents ready when you need them.</p></section>
+      <section class="hero"><div class="hero-art" aria-hidden="true"><div class="sun"></div><div class="arch arch-1"></div><div class="arch arch-2"></div><div class="arch arch-3"></div></div><div class="hero-content"><span class="hero-pill">5 DAYS · 4 CITIES</span><h2>Italy, at your pace.</h2><p>From the first airport shuttle to the last Milan stroll.</p></div></section>
+      <nav class="mainnav" aria-label="Trip sections"><button data-section="plan" class="active">Day plan</button><button data-section="map">Map</button><button data-section="tickets">Tickets</button></nav>
+      <div id="content"></div>
+    </main>
+    <footer>Times are local to Italy. Check your original tickets for final travel details.</footer>
+  </div>
+  <dialog id="unlockDialog"><form id="unlockForm"><button class="close" type="button" id="closeDialog" aria-label="Close">×</button><p class="eyebrow">PRIVATE DOCUMENT</p><h2>Unlock your tickets</h2><p>Enter your trip password. Documents decrypt on this device.</p><label for="tripPassword">Password</label><input id="tripPassword" type="password" autocomplete="off" required><p id="unlockError" role="alert"></p><button class="solid" type="submit">Unlock</button></form></dialog>
+  <dialog id="ticketDialog"><button class="close" type="button" id="closeTicket" aria-label="Close">×</button><div id="ticketContent"></div></dialog>
+  <script src="app.js" defer></script>
+</body>
+</html>

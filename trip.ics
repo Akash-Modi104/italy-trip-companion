@@ -1,0 +1,473 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Italy Trip Companion//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:italy-0-0@trip.local
+DTSTAMP:20261229T200000Z
+DTSTART;TZID=Europe/Rome:20270120T174000
+DTEND;TZID=Europe/Rome:20270120T180000
+SUMMARY:Fiumicino Airport Terminal 3
+DESCRIPTION:Arrival estimate. Collect luggage\, use the restroom and follow bus signs.
+LOCATION:Fiumicino Airport Terminal 3
+END:VEVENT
+BEGIN:VEVENT
+UID:italy-0-1@trip.local
+DTSTAMP:20261229T200000Z
+DTSTART;TZID=Europe/Rome:20270120T180000
+DTEND;TZID=Europe/Rome:20270120T191500
+SUMMARY:Find SIT bus stop
+DESCRIPTION:Confirm the stop on your voucher. Keep a buffer for baggage and walking.
+LOCATION:SIT Bus Shuttle Fiumicino Terminal 3
+END:VEVENT
+BEGIN:VEVENT
+UID:italy-0-2@trip.local
+DTSTAMP:20261229T200000Z
+DTSTART;TZID=Europe/Rome:20270120T193000
+DTEND;TZID=Europe/Rome:20270120T204500
+SUMMARY:Shuttle to Termini
+DESCRIPTION:Planned departure. Use your booked voucher for exact time and boarding point.
+LOCATION:Roma Termini Via Marsala
+END:VEVENT
+BEGIN:VEVENT
+UID:italy-0-3@trip.local
+DTSTAMP:20261229T200000Z
+DTSTART;TZID=Europe/Rome:20270120T204500
+DTEND;TZID=Europe/Rome:20270120T211500
+SUMMARY:Mosaic Hostel
+DESCRIPTION:Walk to reception and check in. Dinner nearby\, then rest.
+LOCATION:Mosaic Hostel Via Cernaia 39B Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:italy-1-0@trip.local
+DTSTAMP:20261229T200000Z
+DTSTART;TZID=Europe/Rome:20270121T091500
+DTEND;TZID=Europe/Rome:20270121T100000
+SUMMARY:Breakfast and travel
+DESCRIPTION:Leave the hostel with time for navigation and metro delays.
+LOCATION:Mosaic Hostel Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:italy-1-1@trip.local
+DTSTAMP:20261229T200000Z
+DTSTART;TZID=Europe/Rome:20270121T100000
+DTEND;TZID=Europe/Rome:20270121T103000
+SUMMARY:Colosseum meeting point
+DESCRIPTION:Arrive early. Check the exact meeting point on the ticket.
+LOCATION:Colosseum Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:italy-1-2@trip.local
+DTSTAMP:20261229T200000Z
+DTSTART;TZID=Europe/Rome:20270121T103000
+DTEND;TZID=Europe/Rome:20270121T114500
+SUMMARY:Colosseum
+DESCRIPTION:English educational tour selected at €26 total. Check your voucher for access and duration.
+LOCATION:Colosseum Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:italy-1-3@trip.local
+DTSTAMP:20261229T200000Z
+DTSTART;TZID=Europe/Rome:20270121T114500
+DTEND;TZID=Europe/Rome:20270121T131500
+SUMMARY:Roman Forum and Palatine
+DESCRIPTION:Explore at a relaxed pace. Check that the selected ticket includes these areas.
+LOCATION:Roman Forum Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:italy-1-4@trip.local
+DTSTAMP:20261229T200000Z
+DTSTART;TZID=Europe/Rome:20270121T131500
+DTEND;TZID=Europe/Rome:20270121T141500
+SUMMARY:Lunch in Monti
+DESCRIPTION:Take a full lunch break.
+LOCATION:Monti Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:italy-1-5@trip.local
+DTSTAMP:20261229T200000Z
+DTSTART;TZID=Europe/Rome:20270121T141500
+DTEND;TZID=Europe/Rome:20270121T151500
+SUMMARY:Walk to Pantheon
+DESCRIPTION:Allow time for navigation and the queue.
+LOCATION:Pantheon Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:italy-1-6@trip.local
+DTSTAMP:20261229T200000Z
+DTSTART;TZID=Europe/Rome:20270121T151500
+DTEND;TZID=Europe/Rome:20270121T160000
+SUMMARY:Pantheon interior
+DESCRIPTION:€7 planning estimate. Buy from the official counter or official site when ready\; entry depends on availability.
+LOCATION:Pantheon Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:italy-1-7@trip.local
+DTSTAMP:20261229T200000Z
+DTSTART;TZID=Europe/Rome:20270121T160000
+DTEND;TZID=Europe/Rome:20270121T163000
+SUMMARY:Piazza Navona
+DESCRIPTION:Walk around the square.
+LOCATION:Piazza Navona Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:italy-1-8@trip.local
+DTSTAMP:20261229T200000Z
+DTSTART;TZID=Europe/Rome:20270121T163000
+DTEND;TZID=Europe/Rome:20270121T171500
+SUMMARY:Trevi Fountain
+DESCRIPTION:Walk to the fountain and take a photo.
+LOCATION:Trevi Fountain Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:italy-1-9@trip.local
+DTSTAMP:20261229T200000Z
+DTSTART;TZID=Europe/Rome:20270121T171500
+DTEND;TZID=Europe/Rome:20270121T180000
+SUMMARY:Spanish Steps
+DESCRIPTION:Enjoy the steps if you have energy.
+LOCATION:Spanish Steps Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:italy-1-10@trip.local
+DTSTAMP:20261229T200000Z
+DTSTART;TZID=Europe/Rome:20270121T180000
+DTEND;TZID=Europe/Rome:20270121T180000
+SUMMARY:Dinner and hostel
+DESCRIPTION:Return to Mosaic for a restful evening.
+LOCATION:Mosaic Hostel Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:italy-2-0@trip.local
+DTSTAMP:20261229T200000Z
+DTSTART;TZID=Europe/Rome:20270122T080000
+DTEND;TZID=Europe/Rome:20270122T090000
+SUMMARY:Breakfast and checkout
+DESCRIPTION:Leave luggage with hostel only if reception confirms storage.
+LOCATION:Mosaic Hostel Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:italy-2-1@trip.local
+DTSTAMP:20261229T200000Z
+DTSTART;TZID=Europe/Rome:20270122T090000
+DTEND;TZID=Europe/Rome:20270122T094500
+SUMMARY:Travel to Vatican
+DESCRIPTION:Metro toward Ottaviano\, then walk. Allow for transfers.
+LOCATION:Ottaviano metro Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:italy-2-2@trip.local
+DTSTAMP:20261229T200000Z
+DTSTART;TZID=Europe/Rome:20270122T094500
+DTEND;TZID=Europe/Rome:20270122T113000
+SUMMARY:St Peter's Basilica
+DESCRIPTION:Square and basilica\, subject to security and religious events. Dress respectfully.
+LOCATION:St Peter's Basilica Vatican
+END:VEVENT
+BEGIN:VEVENT
+UID:italy-2-3@trip.local
+DTSTAMP:20261229T200000Z
+DTSTART;TZID=Europe/Rome:20270122T113000
+DTEND;TZID=Europe/Rome:20270122T123000
+SUMMARY:Return to hostel
+DESCRIPTION:Collect bags and check travel updates.
+LOCATION:Mosaic Hostel Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:italy-2-4@trip.local
+DTSTAMP:20261229T200000Z
+DTSTART;TZID=Europe/Rome:20270122T123000
+DTEND;TZID=Europe/Rome:20270122T131500
+SUMMARY:Lunch
+DESCRIPTION:Eat near Termini before heading to the bus.
+LOCATION:Roma Termini
+END:VEVENT
+BEGIN:VEVENT
+UID:italy-2-5@trip.local
+DTSTAMP:20261229T200000Z
+DTSTART;TZID=Europe/Rome:20270122T131500
+DTEND;TZID=Europe/Rome:20270122T141000
+SUMMARY:Travel to Tiburtina
+DESCRIPTION:Allow time for metro and finding the correct bus bay.
+LOCATION:Roma Tiburtina bus station
+END:VEVENT
+BEGIN:VEVENT
+UID:italy-2-6@trip.local
+DTSTAMP:20261229T200000Z
+DTSTART;TZID=Europe/Rome:20270122T141000
+DTEND;TZID=Europe/Rome:20270122T144500
+SUMMARY:Board FlixBus
+DESCRIPTION:Have your ticket ready. Confirm the bay on the display.
+LOCATION:Roma Tiburtina bus station
+END:VEVENT
+BEGIN:VEVENT
+UID:italy-2-7@trip.local
+DTSTAMP:20261229T200000Z
+DTSTART;TZID=Europe/Rome:20270122T144500
+DTEND;TZID=Europe/Rome:20270122T180000
+SUMMARY:FlixBus to Florence
+DESCRIPTION:Booked transfer. Arrival at Villa Costanza.
+LOCATION:Villa Costanza tram Florence
+END:VEVENT
+BEGIN:VEVENT
+UID:italy-2-8@trip.local
+DTSTAMP:20261229T200000Z
+DTSTART;TZID=Europe/Rome:20270122T180000
+DTEND;TZID=Europe/Rome:20270122T190000
+SUMMARY:Tram and hostel check-in
+DESCRIPTION:Take T1 toward the centre and allow time for the walk.
+LOCATION:PLUS Florence hostel
+END:VEVENT
+BEGIN:VEVENT
+UID:italy-2-9@trip.local
+DTSTAMP:20261229T200000Z
+DTSTART;TZID=Europe/Rome:20270122T190000
+DTEND;TZID=Europe/Rome:20270122T190000
+SUMMARY:Dinner and rest
+DESCRIPTION:Check in and prepare for tomorrow.
+LOCATION:PLUS Florence hostel
+END:VEVENT
+BEGIN:VEVENT
+UID:italy-3-0@trip.local
+DTSTAMP:20261229T200000Z
+DTSTART;TZID=Europe/Rome:20270123T083000
+DTEND;TZID=Europe/Rome:20270123T093000
+SUMMARY:Breakfast
+DESCRIPTION:Start slowly near the hostel.
+LOCATION:PLUS Florence hostel
+END:VEVENT
+BEGIN:VEVENT
+UID:italy-3-1@trip.local
+DTSTAMP:20261229T200000Z
+DTSTART;TZID=Europe/Rome:20270123T093000
+DTEND;TZID=Europe/Rome:20270123T103000
+SUMMARY:Florence Cathedral
+DESCRIPTION:See the Duomo and consider the cathedral interior if the queue fits. Dome climb needs a separate timed ticket.
+LOCATION:Florence Cathedral Santa Maria del Fiore
+END:VEVENT
+BEGIN:VEVENT
+UID:italy-3-2@trip.local
+DTSTAMP:20261229T200000Z
+DTSTART;TZID=Europe/Rome:20270123T103000
+DTEND;TZID=Europe/Rome:20270123T104500
+SUMMARY:Piazza della Signoria
+DESCRIPTION:Short look at the square if time permits.
+LOCATION:Piazza della Signoria Florence
+END:VEVENT
+BEGIN:VEVENT
+UID:italy-3-3@trip.local
+DTSTAMP:20261229T200000Z
+DTSTART;TZID=Europe/Rome:20270123T104500
+DTEND;TZID=Europe/Rome:20270123T110000
+SUMMARY:Walk toward station
+DESCRIPTION:Leave a buffer for finding the platform. Ponte Vecchio is best saved for a longer Florence visit.
+LOCATION:Firenze Santa Maria Novella station
+END:VEVENT
+BEGIN:VEVENT
+UID:italy-3-4@trip.local
+DTSTAMP:20261229T200000Z
+DTSTART;TZID=Europe/Rome:20270123T110000
+DTEND;TZID=Europe/Rome:20270123T112800
+SUMMARY:Station buffer
+DESCRIPTION:Check the departure board and validate if your ticket requires it.
+LOCATION:Firenze Santa Maria Novella station
+END:VEVENT
+BEGIN:VEVENT
+UID:italy-3-5@trip.local
+DTSTAMP:20261229T200000Z
+DTSTART;TZID=Europe/Rome:20270123T112800
+DTEND;TZID=Europe/Rome:20270123T122600
+SUMMARY:Train to Pisa
+DESCRIPTION:Booked Trenitalia regional train.
+LOCATION:Pisa Centrale station
+END:VEVENT
+BEGIN:VEVENT
+UID:italy-3-6@trip.local
+DTSTAMP:20261229T200000Z
+DTSTART;TZID=Europe/Rome:20270123T122600
+DTEND;TZID=Europe/Rome:20270123T130000
+SUMMARY:Walk to Piazza dei Miracoli
+DESCRIPTION:Allow around 25–35 minutes on foot.
+LOCATION:Piazza dei Miracoli Pisa
+END:VEVENT
+BEGIN:VEVENT
+UID:italy-3-7@trip.local
+DTSTAMP:20261229T200000Z
+DTSTART;TZID=Europe/Rome:20270123T130000
+DTEND;TZID=Europe/Rome:20270123T141500
+SUMMARY:Lunch and cathedral square
+DESCRIPTION:Explore the square and take photos.
+LOCATION:Piazza dei Miracoli Pisa
+END:VEVENT
+BEGIN:VEVENT
+UID:italy-3-8@trip.local
+DTSTAMP:20261229T200000Z
+DTSTART;TZID=Europe/Rome:20270123T141500
+DTEND;TZID=Europe/Rome:20270123T150000
+SUMMARY:Tower check-in buffer
+DESCRIPTION:Store large bags as required. Check ticket instructions.
+LOCATION:Leaning Tower of Pisa
+END:VEVENT
+BEGIN:VEVENT
+UID:italy-3-9@trip.local
+DTSTAMP:20261229T200000Z
+DTSTART;TZID=Europe/Rome:20270123T150000
+DTEND;TZID=Europe/Rome:20270123T160000
+SUMMARY:Leaning Tower
+DESCRIPTION:Proposed timed entry\, pending booking. The climb has many stairs.
+LOCATION:Leaning Tower of Pisa
+END:VEVENT
+BEGIN:VEVENT
+UID:italy-3-10@trip.local
+DTSTAMP:20261229T200000Z
+DTSTART;TZID=Europe/Rome:20270123T160000
+DTEND;TZID=Europe/Rome:20270123T165000
+SUMMARY:Return to station
+DESCRIPTION:Walk back with a buffer.
+LOCATION:Pisa Centrale station
+END:VEVENT
+BEGIN:VEVENT
+UID:italy-3-11@trip.local
+DTSTAMP:20261229T200000Z
+DTSTART;TZID=Europe/Rome:20270123T170000
+DTEND;TZID=Europe/Rome:20270123T173200
+SUMMARY:Platform buffer
+DESCRIPTION:Check the departure board.
+LOCATION:Pisa Centrale station
+END:VEVENT
+BEGIN:VEVENT
+UID:italy-3-12@trip.local
+DTSTAMP:20261229T200000Z
+DTSTART;TZID=Europe/Rome:20270123T173200
+DTEND;TZID=Europe/Rome:20270123T183300
+SUMMARY:Train to Florence
+DESCRIPTION:Booked return train.
+LOCATION:Firenze Santa Maria Novella station
+END:VEVENT
+BEGIN:VEVENT
+UID:italy-3-13@trip.local
+DTSTAMP:20261229T200000Z
+DTSTART;TZID=Europe/Rome:20270123T183300
+DTEND;TZID=Europe/Rome:20270123T190000
+SUMMARY:Return to centre
+DESCRIPTION:Walk from Santa Maria Novella and orient yourself.
+LOCATION:Firenze Santa Maria Novella station
+END:VEVENT
+BEGIN:VEVENT
+UID:italy-3-14@trip.local
+DTSTAMP:20261229T200000Z
+DTSTART;TZID=Europe/Rome:20270123T190000
+DTEND;TZID=Europe/Rome:20270123T194500
+SUMMARY:Ponte Vecchio
+DESCRIPTION:Evening walk if you feel rested. Skip if tired.
+LOCATION:Ponte Vecchio Florence
+END:VEVENT
+BEGIN:VEVENT
+UID:italy-3-15@trip.local
+DTSTAMP:20261229T200000Z
+DTSTART;TZID=Europe/Rome:20270123T194500
+DTEND;TZID=Europe/Rome:20270123T194500
+SUMMARY:Dinner and hostel
+DESCRIPTION:Have dinner and return to the hostel.
+LOCATION:PLUS Florence hostel
+END:VEVENT
+BEGIN:VEVENT
+UID:italy-4-0@trip.local
+DTSTAMP:20261229T200000Z
+DTSTART;TZID=Europe/Rome:20270124T071500
+DTEND;TZID=Europe/Rome:20270124T080000
+SUMMARY:Checkout and breakfast
+DESCRIPTION:Check out\, walk to Firenze SMN and allow platform time.
+LOCATION:Firenze Santa Maria Novella station
+END:VEVENT
+BEGIN:VEVENT
+UID:italy-4-1@trip.local
+DTSTAMP:20261229T200000Z
+DTSTART;TZID=Europe/Rome:20270124T082500
+DTEND;TZID=Europe/Rome:20270124T102100
+SUMMARY:Italo to Milan
+DESCRIPTION:Booked train 9908 to Milano Centrale.
+LOCATION:Milano Centrale station
+END:VEVENT
+BEGIN:VEVENT
+UID:italy-4-2@trip.local
+DTSTAMP:20261229T200000Z
+DTSTART;TZID=Europe/Rome:20270124T102100
+DTEND;TZID=Europe/Rome:20270124T110000
+SUMMARY:Luggage and station buffer
+DESCRIPTION:Find staffed luggage storage if needed. Keep valuables with you.
+LOCATION:Milano Centrale station
+END:VEVENT
+BEGIN:VEVENT
+UID:italy-4-3@trip.local
+DTSTAMP:20261229T200000Z
+DTSTART;TZID=Europe/Rome:20270124T110000
+DTEND;TZID=Europe/Rome:20270124T114500
+SUMMARY:Metro to Duomo
+DESCRIPTION:Take M3 to Duomo. Allow time for tickets and navigation.
+LOCATION:Duomo Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:italy-4-4@trip.local
+DTSTAMP:20261229T200000Z
+DTSTART;TZID=Europe/Rome:20270124T114500
+DTEND;TZID=Europe/Rome:20270124T131500
+SUMMARY:Duomo and rooftop
+DESCRIPTION:Choose official cathedral and rooftop entry if budget and queues allow. Book separately if needed.
+LOCATION:Duomo Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:italy-4-5@trip.local
+DTSTAMP:20261229T200000Z
+DTSTART;TZID=Europe/Rome:20270124T131500
+DTEND;TZID=Europe/Rome:20270124T140000
+SUMMARY:Lunch
+DESCRIPTION:Take a relaxed break near the centre.
+LOCATION:Galleria Vittorio Emanuele II Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:italy-4-6@trip.local
+DTSTAMP:20261229T200000Z
+DTSTART;TZID=Europe/Rome:20270124T140000
+DTEND;TZID=Europe/Rome:20270124T151500
+SUMMARY:Galleria and Sforza Castle
+DESCRIPTION:Walk through the Galleria and explore the castle courtyards. Museums require separate tickets.
+LOCATION:Castello Sforzesco Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:italy-4-7@trip.local
+DTSTAMP:20261229T200000Z
+DTSTART;TZID=Europe/Rome:20270124T151500
+DTEND;TZID=Europe/Rome:20270124T161500
+SUMMARY:Return for luggage
+DESCRIPTION:Allow time to collect bags at Centrale.
+LOCATION:Milano Centrale station
+END:VEVENT
+BEGIN:VEVENT
+UID:italy-4-8@trip.local
+DTSTAMP:20261229T200000Z
+DTSTART;TZID=Europe/Rome:20270124T161500
+DTEND;TZID=Europe/Rome:20270124T172500
+SUMMARY:Travel to Linate
+DESCRIPTION:Metro via San Babila and M4 or taxi if delayed. Check current connections.
+LOCATION:Milan Linate Airport
+END:VEVENT
+BEGIN:VEVENT
+UID:italy-4-9@trip.local
+DTSTAMP:20261229T200000Z
+DTSTART;TZID=Europe/Rome:20270124T172500
+DTEND;TZID=Europe/Rome:20270124T192500
+SUMMARY:Airport buffer
+DESCRIPTION:Check bags and clear security. Follow your airline's deadlines.
+LOCATION:Milan Linate Airport
+END:VEVENT
+BEGIN:VEVENT
+UID:italy-4-10@trip.local
+DTSTAMP:20261229T200000Z
+DTSTART;TZID=Europe/Rome:20270124T192500
+DTEND;TZID=Europe/Rome:20270124T211000
+SUMMARY:Flight to Berlin
+DESCRIPTION:Planned easyJet flight. Confirm ticket status and baggage in the vault.
+LOCATION:Berlin Brandenburg Airport
+END:VEVENT
+END:VCALENDAR
